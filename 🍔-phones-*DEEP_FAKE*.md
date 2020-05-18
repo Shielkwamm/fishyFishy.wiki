@@ -11,3 +11,8 @@
 7:58 PM admin: No, I get it so far.
 7:59 PM 🍔: Okay let me continue...
 ```
+
+```
+8:00 PM 🍔: so, a lot of time passed and the case was growing cold about the investigation into the *DEEP_FAKE*, but since it has a level of clearance, people couldn't deny or affirm that it even existed.
+8:02 PM 🍔: However, the subject matter, well, let's say it depicted violence against an oppressed population.
+``
