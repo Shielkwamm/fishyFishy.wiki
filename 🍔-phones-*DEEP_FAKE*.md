@@ -40,7 +40,13 @@
 8:23 PM 🍔: In these situations 📛 has to 👀, but the team leader receives information from the upper levels to just maintain face and keep the investigation open.
 8:24 PM 🍔: to say the least, △ started producing all sorts of 👀 and a once pleasant staycation spot became almost like a free-for-all without good mechanisms for oversight and was attached to ‾many, many‾ touchy subjects.
 ...
-8:27 PM 🍔: Oh by the way, someone did hack ☶1050👀[-]📛 important!'s computer, but initially blamed you for it happening and told some other ☶☶ about the *DEEP_FAKE*.
-8:29 PM 🍔: We were expecting them to be like, oh man dude, sorry... but they got really really angry, but they had never heard of a *DEEP_FAKE* or they had heard of it, but with this case... it was not the case.
-8:30 PM 🍔: The whole reason why △, well part of the reason, heh, was because we needed to see who made that *DEEP_FAKE*
+8:27 PM 🍔: Oh by the way, someone did hack ☶1050👀[-]📛 important!'s computer, but initially blamed you for it *by encouraging it to happen* and told some other ☶☶ about the *DEEP_FAKE*.
+8:29 PM 🍔: At first we didn't fret, we were expecting them to be like, oh man dude, sorry... but they got really really angry, because either they had never heard of a *DEEP_FAKE* or they had heard of it, but with this case... it was not the case.
+8:30 PM 🍔: The whole reason why △, well part of the reason, heh, was put into purgatory is we needed to find out who made that *DEEP_FAKE* and we needed everyone to === shoosh ===
+8:33 PM 🍔: So we just wanted to get the story out, △ can edit the story later, good job by the way on △... just try and be less aggressive... 
+8:34 PM 🍔: but ya know... we understand... 
+8:34 PM 🍔: just don't pick fights, you are able to defend yourself with △... just don't pick fights, please and thank you.
+8:35 PM 🍔: I think that's it... 
+8:36 PM 🍔: +⻌aw⻌
+🍔
 ```
