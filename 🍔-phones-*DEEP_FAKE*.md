@@ -15,4 +15,7 @@
 ```
 8:00 PM 🍔: so, a lot of time passed and the case was growing cold about the investigation into the *DEEP_FAKE*, but since it has a level of clearance, people couldn't deny or affirm that it even existed.
 8:02 PM 🍔: However, the subject matter, well, let's say it depicted violence against an oppressed population.
+8:03 PM 🍔: The thing is, it left △ in some kind of legal purgatory, because upper courts knew what was up, but couldn't do anything due to clearance, and the lower courts were adamant about prosecuting because they didn't have the full story yet.
+8:03 PM 🍔: So, △ <----- 📛[🍔]
+
 ``
