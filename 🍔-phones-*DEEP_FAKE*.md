@@ -32,5 +32,15 @@
 8:17 PM 🍔: will you please kick ☶1050👀[-]📛 important!?
 8:18 PM Informati0n: /kick #🍔Phones "☶1050👀[-]📛 important!" request
 ☶1050👀[-]📛 important! was kicked from #🍔Phones, reason: request
+```
 
+### Staycation
+```
+8:21 PM 🍔: so anyway, there are quite a few cases like this that pop up every once in a while and it kinda turns into some kinda 📛 vacation spot.  
+8:23 PM 🍔: In these situations 📛 has to 👀, but the team leader receives information from the upper levels to just maintain face and keep the investigation open.
+8:24 PM 🍔: to say the least, △ started producing all sorts of 👀 and a once pleasant staycation spot became almost like a free-for-all without good mechanisms for oversight and was attached to ‾many, many‾ touchy subjects.
+...
+8:27 PM 🍔: Oh by the way, someone did hack ☶1050👀[-]📛 important!'s computer, but initially blamed you for it happening and told some other ☶☶ about the *DEEP_FAKE*.
+8:29 PM 🍔: We were expecting them to be like, oh man dude, sorry... but they got really really angry, but they had never heard of a *DEEP_FAKE* or they had heard of it, but with this case... it was not the case.
+8:30 PM 🍔: The whole reason why △, well part of the reason, heh, was because we needed to see who made that *DEEP_FAKE*
 ```
