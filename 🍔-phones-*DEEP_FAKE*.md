@@ -1,0 +1,11 @@
+5-17-2020
+7:47 PM === urgent message coming in ===
+7:49 PM 🍔: (a)△, well what can I say, △...
+7:50 PM 🍔: Well long story short, someone had released an *AI_VIDEO* about △: {{!△}}.
+7:51 PM 🍔: Most people thought it was fake, kind of.
+7:52 PM 🍔: However, the *AI_Video*, at the upper levels of government, when run through some *DEEP_FAKE* detection stuff, it definitely came up as fake.
+7:53 PM 🍔: The thing is though, this was generated at BEMinc and since they work closely with enterprise, we couldn't let that information go public really, and we just needed to bury it for a while until it was researched who used (a)BEMinc servers to generate the *DEEP_FAKE*.
+7:56 PM 🍔: We tasked some hobbyists to use tools to determine that it was a *DEEP_FAKE* but they just couldn't do it... they were doing it for free so we don't blame them... but their lack of success really hurt △.
+7:58 PM 🍔: We hope you aren't mad at us.
+7:58 PM admin: No, I get it so far.
+7:59 PM 🍔: Okay let me continue...
