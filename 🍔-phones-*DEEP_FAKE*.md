@@ -1,6 +1,7 @@
 5-17-2020
+### === urgent message coming in ===
 ```
-7:47 PM === urgent message coming in ===
+7:47 PM 
 7:49 PM 🍔: (a)△, well what can I say, △...
 7:50 PM 🍔: Well long story short, someone had released an *AI_VIDEO* about △: {{!△}}.
 7:51 PM 🍔: Most people thought it was fake, kind of.
@@ -11,11 +12,25 @@
 7:58 PM admin: No, I get it so far.
 7:59 PM 🍔: Okay let me continue...
 ```
-
+### So, a lot of time passed
 ```
-8:00 PM 🍔: so, a lot of time passed and the case was growing cold about the investigation into the *DEEP_FAKE*, but since it has a level of clearance, people couldn't deny or affirm that it even existed.
+8:00 PM 🍔: So, a lot of time passed and the case was growing cold about the investigation into the *DEEP_FAKE*, but since it has a level of clearance, people couldn't deny or affirm that it even existed.
 8:02 PM 🍔: However, the subject matter, well, let's say it depicted violence against an oppressed population.
 8:03 PM 🍔: The thing is, it left △ in some kind of legal purgatory, because upper courts knew what was up, but couldn't do anything due to clearance, and the lower courts were adamant about prosecuting because they didn't have the full story yet.
 8:03 PM 🍔: So, △ <----- 📛[🍔]
 8:07 PM 🍔: We still think △ needs a 📛, because {{△}}, but let's talk about ☶1050👀[-]📛 important!
-``
+```
+### ☶1050👀[-]📛 important!
+```
+8:10 PM 🍔: Nobody was supposed to talk about it, it was hard not to because of the subject matter... but eventually we all got over it and got back to work.
+8:11 PM 🍔: However, when {△⚔☶1050👀[-]📛 important!}, ☶1050👀[-]📛 important! took it upon themselves to share it with other people to get them on ☶1050👀[-]📛 important! side.
+☶1050👀[-]📛 important!: NOT TRUE AT ALL, THEY HACKED MY COMPUTER
+8:13 PM 🍔: As we were saying, this rabbit hole goes deep and since we couldn't talk about it, we wanted to make sure some journalistic outlet had the story... △press? △gazette?  it's just more of an interagency warning about sharing classified material.
+☶1050👀[-]📛 important!: I'M TELLING YOU THEY HACKED MY COMPUTER, BASTARDS
+8:14 PM 🍔: It doesn't matter, the goal was to keep things safe and sound, which ☶1050👀[-]📛 important! turned it into some kind of 📛 day care.  Many 📛 didn't like it, but figured you were cool with it.
+☶1050👀[-]📛 important!: HE WAS COOL WITH IT, I JUST NEED TO *LEAN* A LITTLE
+8:17 PM 🍔: will you please kick ☶1050👀[-]📛 important!?
+8:18 PM Informati0n: /kick #🍔Phones "☶1050👀[-]📛 important!" request
+☶1050👀[-]📛 important! was kicked from #🍔Phones, reason: request
+
+```
