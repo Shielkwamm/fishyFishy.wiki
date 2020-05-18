@@ -1,5 +1,5 @@
 5-17-2020
-## 🍔flavor: 🍔🍔🍔/🍔
+## 🍔flavor: 🍔🍔🍔[🍔]
 >  This 🍔 is one you can eat, ya know in a good way, and not bad way.
 * Glaring grammatical errors
 * lackadaisical misspellings
