@@ -1,4 +1,5 @@
 5-17-2020
+```
 7:47 PM === urgent message coming in ===
 7:49 PM 🍔: (a)△, well what can I say, △...
 7:50 PM 🍔: Well long story short, someone had released an *AI_VIDEO* about △: {{!△}}.
@@ -9,3 +10,4 @@
 7:58 PM 🍔: We hope you aren't mad at us.
 7:58 PM admin: No, I get it so far.
 7:59 PM 🍔: Okay let me continue...
+```
