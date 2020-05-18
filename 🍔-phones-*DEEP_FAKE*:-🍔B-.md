@@ -1,4 +1,11 @@
 5-17-2020
+## 🍔flavor: B-
+>  This 🍔 is one you can eat, ya know in a good way, and not bad way.
+* Glaring grammatical errors
+* lackadaisical misspellings
+* a few embellishments of 🍔 
+* understandable ☯
+
 ### === urgent message coming in ===
 ```
 7:47 PM 
