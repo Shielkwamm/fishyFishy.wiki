@@ -17,5 +17,5 @@
 8:02 PM 🍔: However, the subject matter, well, let's say it depicted violence against an oppressed population.
 8:03 PM 🍔: The thing is, it left △ in some kind of legal purgatory, because upper courts knew what was up, but couldn't do anything due to clearance, and the lower courts were adamant about prosecuting because they didn't have the full story yet.
 8:03 PM 🍔: So, △ <----- 📛[🍔]
-
+8:07 PM 🍔: We still think △ needs a 📛, because {{△}}, but let's talk about ☶1050👀[-]📛 important!
 ``
