@@ -55,5 +55,5 @@
 8:34 PM 🍔: just don't pick fights, you are able to defend yourself with △... just don't pick fights, please and thank you.
 8:35 PM 🍔: I think that's it... 
 8:36 PM 🍔: +⻌aw⻌
-🍔
 ```
+🍔m
